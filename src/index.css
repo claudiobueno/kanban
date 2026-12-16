@@ -1,0 +1,96 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+}
+
+.project-bar,
+.inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.error {
+  padding: 8px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ef4444;
+  border-radius: 6px;
+}
+
+.board {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(220px, 1fr);
+  gap: 16px;
+  overflow-x: auto;
+}
+
+.column {
+  padding: 12px;
+  border: 1px solid #8884;
+  border-radius: 8px;
+  min-height: 120px;
+}
+
+.column-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.column-header h2 {
+  margin: 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #8886;
+  border-radius: 6px;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+}
+
+.card-actions {
+  display: flex;
+  gap: 6px;
+}
+
+dialog {
+  max-width: 420px;
+  border-radius: 8px;
+}
+
+dialog table {
+  width: 100%;
+  margin: 8px 0;
+  text-align: left;
+}
+
